@@ -1,6 +1,63 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Himalaya Ride</title><link rel="stylesheet" href="style.css"></head><body><main>
-<h1>Himalaya Ride</h1>
-<p>More than a bike simulator: the whole Himalaya ride. Manali to Leh, Khardung La, Pangong Lake and Umling La on 970 km of real roads.</p>
-<p><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a></p>
-</main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Himalaya Ride</title>
+<meta name="description" content="Ride a loaded motorcycle through the real Ladakh: Leh, Pangong Lake and Umling La. Free on iPhone and Android.">
+<meta name="theme-color" content="#2a5da8">
+<meta property="og:title" content="Himalaya Ride">
+<meta property="og:description" content="Ride a loaded motorcycle through the real Ladakh. Free to download.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://devrinshadnk.github.io/himalaya-ride-stages/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<meta property="og:url" content="https://devrinshadnk.github.io/himalaya-ride-stages/">
+<link rel="canonical" href="https://devrinshadnk.github.io/himalaya-ride-stages/">
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="shade" aria-hidden="true"></div>
+
+<header>
+  <a class="name" href="#ladakh"><img src="icon.png" alt="" width="44" height="44">Himalaya Ride</a>
+</header>
+
+<main>
+  <section id="ladakh"><div class="copy">
+    <h1>Ride the real Ladakh</h1>
+    <p>970 km of true mountain road, on your phone.</p>
+  </div></section>
+  <section id="pangong"><div class="copy">
+    <h2>Beside Pangong Lake</h2>
+    <p>Blue water at 4,225 m, and bare mountains all around.</p>
+  </div></section>
+  <section id="umlingla"><div class="copy">
+    <h2>Up to Umling&nbsp;La</h2>
+    <p>5,798 m, on one of the highest roads in the world.</p>
+  </div></section>
+</main>
+
+<div class="stores">
+  <a href="https://apps.apple.com/app/id6841086613"><img src="apple.svg" alt="Download on the App Store" width="180" height="60"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.devrinshadnk.himalayaride"><img src="google.png" alt="Get it on Google Play" width="202" height="60"></a>
+  <p>Free to download. Your first bike is free.</p>
+</div>
+
+<nav aria-label="Places">
+  <a href="#ladakh"><span>Ladakh <b>3,500 m</b></span></a>
+  <a href="#pangong"><span>Pangong Lake <b>4,225 m</b></span></a>
+  <a href="#umlingla"><span>Umling La <b>5,798 m</b></span></a>
+</nav>
+
+<footer>
+  <a href="https://devrinshadnk.github.io/himalaya-ride-stages/support.html">Support</a>
+  <a href="https://devrinshadnk.github.io/himalaya-ride-stages/privacy.html">Privacy</a>
+  <span>App Store is a trademark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</span>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
